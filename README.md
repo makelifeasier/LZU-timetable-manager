@@ -1,5 +1,7 @@
 # 兰大课表 · Android 桌面小组件
 
+[项目主页](https://makelifeasier.github.io/LZU-timetable-manager/)
+
 [![CI](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml)
 &nbsp;MIT License&nbsp;·&nbsp;Android 12+&nbsp;·&nbsp;v3.4
 
