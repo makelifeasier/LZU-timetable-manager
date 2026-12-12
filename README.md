@@ -1,5 +1,7 @@
 # 兰大课表 · Android 桌面小组件
 
+[English quick start](#english-quick-start)
+
 [项目主页](https://makelifeasier.github.io/LZU-timetable-manager/)
 
 [![CI](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml)
@@ -347,3 +349,9 @@ $env:JAVA_HOME = "<你的 JDK 17 目录，如 C:\Program Files\Eclipse Adoptium\
    自动发现与兜底链接都会跟随该入口的域名。
 
 ---
+
+## English quick start
+
+Import your Lanzhou University timetable and check class times and rooms on your Android home screen. Unofficial app for Android 12 or later.
+
+[Download and release notes](https://github.com/makelifeasier/LZU-timetable-manager/releases/latest) · [All projects](https://makelifeasier.github.io/)
