@@ -1,6 +1,6 @@
 # 兰大课表 · Android 桌面小组件
 
-[English quick start](#english-quick-start)
+[English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/LZU-timetable-manager/discussions/1)
 
 [项目主页](https://makelifeasier.github.io/LZU-timetable-manager/)
 
@@ -195,8 +195,7 @@ adb install -r timetable-v3.4.apk
 | 顶部黄条「登录已过期…」 | 会话过期（正常，教务系统会踢人）。重登一次即可 |
 | 网页显示 `ERR_CLEARTEXT_NOT_PERMITTED` | 已修复（明文只放行 jwk.lzu.edu.cn）。若仍出现，说明教务系统换了新的明文域名，需要把该域名加进 `res/xml/network_security_config.xml` |
 | 诊断显示 **HTTP 404** 且最终 URL 是 `login.jsp` | 未登录被挡在门外，重新登录 |
-| 诊断显示「解析出 0 门课」 | 教务系统可能改版了。点「导出 HTML」把原始页面导出，
-发给我 → 按真实结构改解析器（解析器已内置 rowspan/多段/单双周兜底，改版概率低） |
+| 诊断显示「解析出 0 门课」 | 可以在[留言板](https://github.com/makelifeasier/LZU-timetable-manager/discussions/1)说明学期、应用版本和解析结果。请勿公开上传教务页面或个人课表。 |
 | 周次显示不对 | 设置 → 周次 → 校正「现在是第几周」 |
 | 通知不响 | Android 13+ 需授权通知；另外精确闹钟权限被拒时会自动降级为非精确定时 |
 
@@ -344,7 +343,7 @@ $env:JAVA_HOME = "<你的 JDK 17 目录，如 C:\Program Files\Eclipse Adoptium\
    组件很矮时页脚会自动收起（判据是"收掉能不能换来一整行"，不是固定阈值，
    免得出现"高一点反而少一行"的断层）。
 6. 解析规则建立在**一份真实页面结构**上（14 节 / 7 天 / 45 段课，已匿名化）。
-   若教务系统大改版导致解析为空，走「诊断 → 导出 HTML」反馈即可快速适配。
+   若教务系统改版导致解析为空，可用「诊断 → 导出 HTML」在本地检查。公开反馈时请勿附上原始页面。
 7. 学校若更换教务系统域名，可在「设置 → 课表来源 → 登录入口（高级）」里改，
    自动发现与兜底链接都会跟随该入口的域名。
 
@@ -354,4 +353,4 @@ $env:JAVA_HOME = "<你的 JDK 17 目录，如 C:\Program Files\Eclipse Adoptium\
 
 Import your Lanzhou University timetable and check class times and rooms on your Android home screen. Unofficial app for Android 12 or later.
 
-[Download and release notes](https://github.com/makelifeasier/LZU-timetable-manager/releases/latest) · [All projects](https://makelifeasier.github.io/)
+[Download and release notes](https://github.com/makelifeasier/LZU-timetable-manager/releases/latest) · [All projects](https://makelifeasier.github.io/) · [Leave a message](https://github.com/makelifeasier/LZU-timetable-manager/discussions/1)
