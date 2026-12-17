@@ -1,6 +1,6 @@
 # 兰大课表 · Android 桌面小组件
 
-[English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/LZU-timetable-manager/discussions/1)
+[English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/LZU-timetable-manager/discussions/1) · [mklfesr@outlook.com](mailto:mklfesr@outlook.com)
 
 [项目主页](https://makelifeasier.github.io/LZU-timetable-manager/)
 
