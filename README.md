@@ -1,23 +1,18 @@
-# 兰大课表 · Android 桌面小组件
+# 兰大课表｜下节课在哪上？看一眼手机桌面就知道
 
 [English quick start](#english-quick-start) · [留言 / Feedback](https://github.com/makelifeasier/LZU-timetable-manager/discussions/1) · [mklfesr@outlook.com](mailto:mklfesr@outlook.com)
 
-[项目主页](https://makelifeasier.github.io/LZU-timetable-manager/)
+用兰州大学统一身份认证登录一次，课表自动导入。**这节课还剩多久、下节课几点开始、在哪间教室**，Android 桌面小组件都能直接看。
 
-[![CI](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml)
-&nbsp;MIT License&nbsp;·&nbsp;Android 12+&nbsp;·&nbsp;v3.4
+临时调课可以只改当天，其他周照旧。开启课前提醒，或选用 AI 助手输入「下周一停课」，先看预览再决定是否应用。
 
-**下载**：到 [Releases](https://github.com/makelifeasier/LZU-timetable-manager/releases/latest) 拿 `timetable-v3.4.apk`（约 2.9 MB），
-手机点开即装（会提示「未知来源」，属正常 —— 没走应用商店）。
+[**下载 Android APK · v3.4 · 约 2.9 MB**](https://github.com/makelifeasier/LZU-timetable-manager/releases/download/v3.4/timetable-v3.4.apk) · [发行说明](https://github.com/makelifeasier/LZU-timetable-manager/releases/latest) · [项目主页](https://makelifeasier.github.io/LZU-timetable-manager/)
 
-把兰州大学教务系统「学生课表」导入安卓，并在**桌面小组件**上直接显示今日课程。
-
-**任何兰大同学装上就能用** —— 不需要填任何链接、学号或配置：登录一次统一身份认证，
-App 自己把**你自己的**课表链接找出来并记住。
+[![CI](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/makelifeasier/LZU-timetable-manager/actions/workflows/ci.yml) · Android 12 及以上 · MIT 许可证 · 非官方项目。安装 APK 时，系统可能会提示允许从当前来源安装。
 
 > **免责声明**：这是一个**非官方**的个人项目，与兰州大学及其任何部门**无关**，也未获其授权或背书。
 > 它只是在你自己的手机上、用**你自己的账号**，替你手动点几下教务系统网页并缓存结果，
-> 不绕过任何权限控制，也不向任何第三方上传数据。仅供个人学习与自用；
+> 默认在本机处理课表，不绕过权限控制。可选的 AI 调课会向你配置的服务发出请求。仅供个人学习与自用，
 > 使用前请自行确认是否符合学校相关规定，因使用产生的后果由使用者自负。
 > 校名、教务系统名称等归各自权利人所有。
 
@@ -351,6 +346,6 @@ $env:JAVA_HOME = "<你的 JDK 17 目录，如 C:\Program Files\Eclipse Adoptium\
 
 ## English quick start
 
-Import your Lanzhou University timetable and check class times and rooms on your Android home screen. Unofficial app for Android 12 or later.
+See your next classroom and the time left in your current class on the Android home screen. Sign in to Lanzhou University once to import the timetable. A one-day change leaves the rest of the term intact. Unofficial app for Android 12 or later.
 
 [Download and release notes](https://github.com/makelifeasier/LZU-timetable-manager/releases/latest) · [All projects](https://makelifeasier.github.io/) · [Leave a message](https://github.com/makelifeasier/LZU-timetable-manager/discussions/1)
